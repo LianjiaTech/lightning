@@ -25,7 +25,7 @@ require (
 	github.com/coreos/go-semver v0.3.1 // indirect
 	github.com/goccy/go-json v0.11.1 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/klauspost/compress v1.20.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/kr/text v0.2.0 // indirect
 	github.com/nubix-io/gluabit32 v0.0.0-20190708203852-cb1e79982fc9 // indirect
 	github.com/nubix-io/gluasocket v0.0.0-20191219185455-6c63b949f5b0 // indirect
